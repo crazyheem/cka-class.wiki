@@ -1,6 +1,3 @@
-Certification Details
-
-
 **Certified Kubernetes Administrator:** https://www.cncf.io/certification/cka/
 
 **Exam Curriculum (Topics):** https://github.com/cncf/curriculum
